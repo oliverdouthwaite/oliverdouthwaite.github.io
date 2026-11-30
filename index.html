@@ -1,7 +1,27 @@
-<html>
-
-  <body>
-    <h1>Oliver Douthwaite</h1>
-    <p>Welcome to my website!</p>
-  </body>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1eb">
+  <meta name="description" content="A little corner of the internet for the work, ideas, and things I care about.">
+  <title>Your Name — Personal Website</title>
+  <style>
+    :root{color-scheme:light;--paper:#f4f1eb;--ink:#202820;--muted:#72776d;--accent:#d15c3d;--line:rgba(32,40,32,.17);--serif:Georgia,'Times New Roman',serif;--sans:'Helvetica Neue',Helvetica,Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}.page{width:min(1120px,calc(100% - 64px));margin:auto}
+    header{min-height:92px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.wordmark{font-family:var(--serif);font-size:20px;letter-spacing:-.04em}nav{display:flex;align-items:center;gap:32px;font-size:12px;color:var(--muted)}nav a:hover,.text-link:hover{color:var(--accent)}.availability{display:inline-flex;align-items:center;gap:9px}.dot{width:7px;height:7px;background:#6e8c62;border-radius:50%;box-shadow:0 0 0 4px rgba(110,140,98,.13)}
+    main{padding:96px 0 86px}.eyebrow{display:flex;gap:12px;align-items:center;margin:0 0 27px;color:var(--muted);font-size:11px;letter-spacing:.13em;text-transform:uppercase}.eyebrow:before{content:'';width:27px;height:1px;background:var(--accent)}h1{max-width:850px;margin:0;font-family:var(--serif);font-size:clamp(58px,9.2vw,112px);font-weight:400;letter-spacing:-.075em;line-height:.94}h1 em{color:var(--accent);font-weight:400}
+    .intro{display:grid;grid-template-columns:1fr 280px;gap:50px;align-items:end;margin-top:53px}.intro-copy{max-width:510px;margin:0;color:#555d53;font-family:var(--serif);font-size:clamp(19px,2.4vw,25px);line-height:1.55}.intro-copy strong{color:var(--ink);font-weight:400}.side-note{padding-left:17px;border-left:1px solid var(--accent);color:var(--muted);font-size:12px;line-height:1.7}.side-note span{display:block;color:var(--ink);margin-bottom:4px}.actions{display:flex;gap:25px;align-items:center;margin-top:35px;font-size:12px}.button{display:inline-flex;align-items:center;gap:22px;padding:15px 18px;background:var(--ink);color:var(--paper);transition:background .2s,transform .2s}.button:hover{background:var(--accent);transform:translateY(-2px)}.text-link{border-bottom:1px solid var(--line);padding-bottom:5px;transition:color .2s}.arrow{font-size:16px;line-height:10px}
+    .lower{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding-top:24px;border-top:1px solid var(--line)}.section-label{margin:0 0 24px;color:var(--muted);font-size:10px;letter-spacing:.14em;text-transform:uppercase}.selected-link{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:13px 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:20px}.selected-link small{color:var(--muted);font-family:var(--sans);font-size:10px;letter-spacing:.06em;white-space:nowrap}.note{max-width:360px;margin:0;color:#555d53;font-family:var(--serif);font-size:20px;line-height:1.55}.note span{color:var(--accent)}footer{min-height:76px;display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:1px solid var(--line);color:var(--muted);font-size:10px}.socials{display:flex;gap:20px}
+    @media(max-width:700px){.page{width:min(calc(100% - 40px),540px)}header{min-height:76px}nav{gap:17px}nav .availability{display:none}main{padding:75px 0 65px}.intro{grid-template-columns:1fr;gap:27px;margin-top:35px}.side-note{max-width:290px}.lower{grid-template-columns:1fr;gap:46px}}
+    @media(max-width:390px){.page{width:calc(100% - 32px)}nav{gap:12px;font-size:11px}.wordmark{font-size:18px}.actions{gap:18px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important}}
+  </style>
+</head>
+<body><div class="page">
+  <header><a class="wordmark" href="#top" aria-label="Your Name, home">Your Name<span style="color:var(--accent)">.</span></a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#work">Work</a><a href="mailto:hello@example.com">Contact <span aria-hidden="true">↗</span></a><span class="availability"><i class="dot" aria-hidden="true"></i> Open to good things</span></nav></header>
+  <main id="top"><p class="eyebrow">A personal corner of the internet</p><h1>Making things<br>with <em>meaning.</em></h1><div class="intro" id="about"><div><p class="intro-copy">Hello, I’m <strong>Your Name</strong> — a [your role] based in [your city]. I bring curiosity, care, and a little bit of craft to the things I make.</p><div class="actions"><a class="button" href="#work">A little about my work <span class="arrow" aria-hidden="true">↘</span></a><a class="text-link" href="mailto:hello@example.com">Say hello</a></div></div><aside class="side-note"><span>Currently</span>Working on thoughtful projects, learning as I go, and finding time for the things that happen away from a screen.</aside></div></main>
+  <section class="lower" id="work" aria-label="Work and current interests"><div><p class="section-label">A few things I do</p><a class="selected-link" href="mailto:hello@example.com"><span>[Your specialty or service]</span><small>01&nbsp; ↗</small></a><a class="selected-link" href="mailto:hello@example.com"><span>[A project or area you care about]</span><small>02&nbsp; ↗</small></a><a class="selected-link" href="mailto:hello@example.com"><span>[Something you’re exploring]</span><small>03&nbsp; ↗</small></a></div><div><p class="section-label">A note to self</p><p class="note">“Stay curious. Make useful things. Leave a little room for <span>surprise.</span>”</p></div></section>
+  <footer><span>© <span id="year">2026</span> Your Name. Made with care.</span><div class="socials"><a href="https://www.linkedin.com/" aria-label="LinkedIn">LinkedIn ↗</a><a href="https://github.com/" aria-label="GitHub">GitHub ↗</a></div></footer>
+</div><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body>
 </html>
